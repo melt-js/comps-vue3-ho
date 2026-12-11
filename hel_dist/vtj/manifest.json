@@ -1,7 +1,7 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-ho",
-  "version": "2026.12.11",
+  "version": "2026.12.11-1",
   "library": "MeltCompsVue3Ho",
   "assetsLibrary": "MeltCompsVue3HoMaterial",
   "components": [
@@ -25,7 +25,7 @@
     "HoSessionSteps",
     "HoWorkoutHistory"
   ],
-  "material": "098bfa4d7f5f2737/material.js",
-  "hel": "098bfa4d7f5f2737/hel.js",
-  "umd": "098bfa4d7f5f2737/umd.js"
+  "material": "6887ffc678a78530/material.js",
+  "hel": "6887ffc678a78530/hel.js",
+  "umd": "6887ffc678a78530/umd.js"
 }

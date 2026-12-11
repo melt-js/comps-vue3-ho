@@ -3,17 +3,17 @@
     "name": "comps-vue3-ho",
     "app_group_name": "comps-vue3-ho",
     "git_repo_url": "",
-    "online_version": "2026.12.11",
-    "build_version": "2026.12.11",
+    "online_version": "2026.12.11-1",
+    "build_version": "2026.12.11-1",
     "platform": "unpkg",
-    "create_at": "2026-12-11T15:17:27.185Z"
+    "create_at": "2026-12-11T15:21:08.023Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
     "extract_mode": "build",
     "sub_app_name": "comps-vue3-ho",
-    "sub_app_version": "comps-vue3-ho@2026.12.11",
-    "version_tag": "2026.12.11",
+    "sub_app_version": "comps-vue3-ho@2026.12.11-1",
+    "version_tag": "2026.12.11-1",
     "src_map": {
       "webDirPath": "",
       "htmlIndexSrc": "https://melt-js.github.io/comps-vue3-ho/hel_dist/index.html",
@@ -86,7 +86,7 @@
       "srvModSrcIndex": ""
     },
     "html_content": "<!doctype html>\n<!-- hel-standalone：给 src/style.css 的调试页样式做作用域，避免 hel_dist 把页面级样式注入宿主 -->\n<html lang=\"zh-CN\" class=\"hel-standalone\">\n  <head>\n    <script\n      data-helappend=\"0\"\n      src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js\"\n    ></script>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"https://melt-js.github.io/comps-vue3-ho/hel_dist/favicon.ico\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-vue3-ho</title>\n    <script type=\"module\" crossorigin src=\"https://melt-js.github.io/comps-vue3-ho/hel_dist/assets/index-8SjAtlW3.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-ho/hel_dist/assets/preload-helper-CYB85dW2.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-ho/hel_dist/assets/vendor-Dgk8SOGf.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-ho/hel_dist/assets/shared-runtime-hmd_KuKc.js\">\n    </head>\n  <body>\n    <div id=\"app\"></div>\n  </body>\n</html>\n",
-    "create_at": "2026-12-11T15:17:27.185Z",
+    "create_at": "2026-12-11T15:21:08.023Z",
     "desc": "this version meta is created by hel-dev-utils@5.4.3"
   }
 }
